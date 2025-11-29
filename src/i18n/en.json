@@ -1,0 +1,13 @@
+{
+  "app": {
+    "title": "Travel Planning"
+  },
+  "placeTypes": {
+    "all": "All",
+    "tourist_attraction": "Tourist Attraction",
+    "zoo": "Zoo",
+    "museum": "Museum",
+    "park": "Park"
+
+  }
+}

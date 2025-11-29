@@ -1,0 +1,21 @@
+{
+  "app": {
+    "title": "去哪"
+  },
+  "placeTypes": {
+    "all": "全部",
+    "tourist_attraction": "觀光景點",
+    "zoo": "動物園",
+    "museum": "博物館",
+    "park": "公園",
+    "place_of_worship": "宗教場所",
+    "amusement_park": "遊樂園",
+    "mosque": "清真寺",
+    "art_gallery": "美術館",
+    "cafe": "咖啡廳",
+    "shopping_mall": "購物中心",
+    "department_store": "百貨公司",
+    "florist": "花店"
+
+  }
+}
